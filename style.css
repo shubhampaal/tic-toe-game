@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lato", sans-serif;
+}
+
+.gameContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 70px;
+  margin-top: 100px;
+  /* background-color: rgb(191, 108, 0); */
+
+  .gameinfo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 0 34px; */
+    font-family: "Lato", sans-serif;
+    flex-direction: column;
+    gap: 40px;
+
+    .info {
+      font-size: 22px;
+    }
+    #reset {
+      margin: 0 23px;
+      padding: 1px 18px;
+      background: #f3e7f9;
+      border-radius: 6px;
+      cursor: pointer;
+     
+      font-size: 18px;
+      font-weight: 500;
+    }
+  }
+
+  .gameblock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .row {
+      display: flex;
+      align-items: center;
+
+      .box {
+        width: 20vh;
+        height: 20vh;
+        border: 2px solid black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 40px;
+        cursor: pointer;
+      }
+
+      .box:hover {
+        background-color: rgb(242, 234, 250);
+      }
+      .box1 {
+        border-left: none;
+        border-top: none;
+      }
+      .box2 {
+        border-top: none;
+      }
+      .box3 {
+        border-right: none;
+        border-top: none;
+      }
+      .box4 {
+        border-left: none;
+      }
+      .box6 {
+        border-right: none;
+      }
+      .box7 {
+        border-bottom: none;
+        border-left: none;
+      }
+      .box8 {
+        border-bottom: none;
+      }
+      .box9 {
+        border-bottom: none;
+        border-right: none;
+      }
+    }
+  }
+
+
+
+}
+
+.pop_up{
+    display: flex;
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(141, 141, 141, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+
+    .pop_up_content{
+        animation: modalPopup 0.3s ease-out;
+        /* display: flex; */
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: 500;
+        gap: 100px;
+        width: 400px;
+        height: 250px;
+
+
+        .pop_up_heading{
+                color: #911d91;
+                margin-bottom: 1.5rem;
+                font-family: 'Baloo Bhaina 2', cursive;
+                font-size: 1.8rem;
+            }
+
+        #play_again{
+            margin-top: 25px;
+            padding: 10px 20px;
+            background-color: #f3e7f9;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+
+    }
+
+}
+
+@keyframes modalPopup {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+}
